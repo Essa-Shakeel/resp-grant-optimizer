@@ -1,0 +1,14 @@
+{
+  "name": "resp-grant-optimizer",
+  "version": "1.0.0",
+  "description": "Capture every dollar of the Canada Education Savings Grant, including catch-up years.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/resp-grant-optimizer/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

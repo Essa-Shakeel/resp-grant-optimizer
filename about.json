@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Grant for each year: 20% of contributions on up to 2,500 a year, plus catch-up up to 1,000 a year",
+    "Carries unused room forward, so a late contribution can still earn grant",
+    "Shows the optimal contribution plan that reaches the 7,200 lifetime grant",
+    "Flags grant missed by age 17 and the balance at age 18",
+    "Cumulative grant chart for your plan against the optimal plan"
+  ],
+  "how": "Grant each year is `20% x min(contribution, unused room, 5,000)`, capped so the lifetime total stays at 7,200. Unused room adds 2,500 a year from birth and carries forward. Grant stops after the year the child turns 17. The balance at 18 is `sum of (contribution + grant) x (1 + r)^(18 - age at deposit)`.",
+  "topics": ["resp", "education-savings", "canada", "personal-finance", "tax"]
+}
